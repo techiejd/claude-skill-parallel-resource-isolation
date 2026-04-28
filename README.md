@@ -70,6 +70,10 @@ Pure Scout approach — each Claude observes system state, silently adapts, and 
 
 Validated through subagent pressure scenarios across RED/GREEN/REFACTOR cycles — agents instructed to start dev servers, run e2e tests, and write to the DB without seeing each other. Without the skill, agents kill each other's processes and use shared DB state. With the skill, all three resource types are isolated.
 
+## Star this project
+
+Stars are the signal I use to decide whether to keep investing in a skill. If `parallel-resource-isolation` saved you a port collision or a corrupted-DB debug session, [star the repo](https://github.com/techiejd/claude-skill-parallel-resource-isolation) — it's the difference between this getting more stack adapters and going stale.
+
 ## Contributing
 
 Issues and PRs welcome — especially stack adapters (Vite, SvelteKit, plain Postgres, Vitest). When proposing an adapter, describe the failure mode in the new stack and what `lsof`/env-var pattern resolves it. See [SKILL.md](./SKILL.md) for the existing patterns.
